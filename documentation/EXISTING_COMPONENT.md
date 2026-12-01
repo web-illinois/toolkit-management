@@ -12,7 +12,8 @@
  
 2. In the */builder/* section ilw-component.json, add a new node in `versions` signifying the new version of the component. See [ilw-card example](https://github.com/web-illinois/ilw-card/blob/main/builder/ilw-card.json). If the change doesn't require a change to the builder template, then you can reference the old template. If the change requires a change to the builder template, then reference the new template you are going to create. 
 3. If the change requires a change to the builder template, then create a new builder template file in the */builder/versions/*.  
-4. In the *package.json* file at the root, update the version to the current version. 
+4. In the *package.json* file at the root, update the version to the current version.
+5. Test that everything has been updated correctly using the command `npm run test`
 
 ### Update your branch
 
@@ -22,6 +23,12 @@
 8. Type in the version number under Release title and choose "Generate release notes". You may edit the release notes as needed. 
 9. Click **Publish release**. This will run two actions -- the first one will push the changes to NPM to allow the toolkit-management component build the component to the toolkit.js and toolkit.css, and the second one will push the code to the CDN so it can be accessed manually. You can verify this action at [https://www.npmjs.com/org/illinois-toolkit](https://www.npmjs.com/org/illinois-toolkit).
 10. Create a comment in the issue ([see the toolkit project view](https://github.com/orgs/web-illinois/projects/7/views/1)) with a testing link for the testers. This will most likely be the [Toolkit Builder](https://builder3.toolkit.illinois.edu/index.html) application. 
+
+## Troubleshooting
+If your release does not publish correctly here are some things to try:
+1. Go to your Github Actions tab and look for the deploy error.
+2. Once you've identified a fix make sure that you delete BOTH the release and the tag you created.
+3. Try the 'Update your branch' steps above again.
  
 ## Adding an alpha / beta version
 
