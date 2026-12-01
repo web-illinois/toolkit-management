@@ -22,7 +22,7 @@
 7. Under *Choose a tag*, type in your version number and then click on "Create new tag: .... on publish". 
 8. Type in the version number under Release title and choose "Generate release notes". You may edit the release notes as needed. 
 9. Click **Publish release**. This will run two actions -- the first one will push the changes to NPM to allow the toolkit-management component build the component to the toolkit.js and toolkit.css, and the second one will push the code to the CDN so it can be accessed manually. You can verify this action at [https://www.npmjs.com/org/illinois-toolkit](https://www.npmjs.com/org/illinois-toolkit).
-10. Either ask for the component to be added to the toolkit builder, or [add the component to the builder yourself](https://github.com/web-illinois/toolkit-builder-3?tab=readme-ov-file#adding-to-this-project).
+10. Update the builder by runing the deploy_release action in the [toolkit-builder-3 repo](https://github.com/web-illinois/toolkit-builder-3).
 11. Create a comment in the issue ([see the toolkit project view](https://github.com/orgs/web-illinois/projects/7/views/1)) with a testing link for the testers. This will most likely be the [Toolkit Builder](https://builder3.toolkit.illinois.edu/index.html) application. 
 
 ## Troubleshooting
