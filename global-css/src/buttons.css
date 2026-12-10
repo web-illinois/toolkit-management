@@ -69,7 +69,8 @@ a.ilw-button.ilw-theme-orange-solid:visited, button.ilw-button.ilw-theme-orange-
 a.ilw-button.ilw-theme-blue-1:hover, button.ilw-button.ilw-theme-blue-1:hover, ul.ilw-buttons a.ilw-theme-blue-1:hover, ul.ilw-buttons button.ilw-theme-blue-1:hover, 
 a.ilw-button.ilw-theme-orange-1:hover, button.ilw-button.ilw-theme-orange-1:hover, ul.ilw-buttons a.ilw-theme-orange-1:hover, ul.ilw-buttons button.ilw-theme-orange-1:hover,
 a.ilw-button.ilw-theme-blue-solid:hover, button.ilw-button.ilw-theme-blue-solid:hover, ul.ilw-buttons a.ilw-theme-blue-solid:hover, ul.ilw-buttons button.ilw-theme-blue-solid:hover, 
-a.ilw-button.ilw-theme-orange-solid:hover, button.ilw-button.ilw-theme-orange-solid:hover, ul.ilw-buttons a.ilw-theme-orange-solid:hover, ul.ilw-buttons button.ilw-theme-orange-solid:hover {
+a.ilw-button.ilw-theme-orange-solid:hover, button.ilw-button.ilw-theme-orange-solid:hover, ul.ilw-buttons a.ilw-theme-orange-solid:hover, ul.ilw-buttons button.ilw-theme-orange-solid:hover,
+ul.ilw-buttons.ilw-theme-blue-solid a:hover, ul.ilw-buttons.ilw-theme-blue-solid button.ilw-button:hover, ul.ilw-buttons.ilw-theme-orange-solid a:hover, ul.ilw-buttons.ilw-theme-orange-solid button.ilw-button:hover {
     border: 2px solid var(--ilw-color--control);
 }
 
